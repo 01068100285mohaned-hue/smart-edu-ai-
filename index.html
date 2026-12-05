@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMART EDU AI</title>
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1264d8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SMART EDU AI</h1>
+        <p>مساعدك الذكي في التعليم</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>📚 حوّل درسك إلى ملزمة</h2>
+            <p>ارفع صورة الدرس ودع الذكاء الاصطناعي يساعدك</p>
+            <br>
+            <button onclick="startApp()">ابدأ الآن</button>
+        </div>
+
+        <div class="card" id="uploadSection" style="display:none;">
+            <h2>📸 اختار صورة الدرس</h2>
+            <br>
+               
+<input
+    type="file"
+    id="lessonImage"
+    accept="image/*"
+    capture="environment"
+    onchange="showFileName()"
+>
+
+            >
+
+            <p id="fileName"></p>
+            <img id="preview" style="display:none; width:100%; max-width:400px; margin:20px auto; border-radius:12px;">
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
